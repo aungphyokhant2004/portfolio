@@ -1,6 +1,6 @@
 import { SiReact, SiNodedotjs, SiJavascript, SiTailwindcss, SiPrisma, SiMysql, SiFigma } from "react-icons/si";
 import { HiOutlineCode, HiOutlineBadgeCheck, HiOutlineSparkles } from "react-icons/hi";
-import myPhoto from "../assets/dew adelion.jpg";
+import myPhoto from "../assets/myphoto.jpg";
 
 export default function Profile() {
   const stats = [

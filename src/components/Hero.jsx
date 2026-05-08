@@ -16,7 +16,7 @@ import {
 } from "react-icons/si";
 import { FaCss3 } from "react-icons/fa";
 
-import myPhoto from "../assets/dew adelion.jpg";
+import myPhoto from "../assets/myphoto.jpg";
 
 const Hero = () => {
   // Category အလိုက် Skill များကို ခွဲခြားထားခြင်း
@@ -79,10 +79,14 @@ const Hero = () => {
               Download CV <LuDownload />
             </button>
             <div className="flex gap-2">
-              <a href="#" className="p-3 border rounded-xl hover:bg-gray-50 text-slate-600 hover:text-blue-600 transition-colors">
+              <a
+                href="https://github.com/aungphyokhant2004"
+                className="p-3 border rounded-xl hover:bg-gray-50 text-slate-600 hover:text-blue-600 transition-colors">
                 <LuGithub size={24} />
               </a>
-              <a href="#" className="p-3 border rounded-xl hover:bg-gray-50 text-slate-600 hover:text-blue-600 transition-colors">
+              <a
+                href="https://linkedin.com/in/aungphyokhant"
+                className="p-3 border rounded-xl hover:bg-gray-50 text-slate-600 hover:text-blue-600 transition-colors">
                 <LuLinkedin size={24} />
               </a>
             </div>

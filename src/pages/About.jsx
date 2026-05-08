@@ -1,7 +1,7 @@
 import { SiJavascript, SiReact, SiNodedotjs, SiHtml5, SiReadthedocs, SiGoogleclassroom, SiGithub, SiTarget, SiCheckmarx } from "react-icons/si";
 import { FaLinkedin, FaAward } from "react-icons/fa";
 
-import myPhoto from "../assets/dew adelion.jpg";
+import myPhoto from "../assets/myphoto.jpg";
 import ct1 from "../assets/ct1.png"; // သင်တန်းဆင်း certificate 1
 import ct2 from "../assets/ct2.png"; // သင်တန်းဆင်း certificate 2
 

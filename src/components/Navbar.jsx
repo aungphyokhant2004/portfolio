@@ -25,7 +25,7 @@ const Navbar = () => {
                 <Code2 className="text-white" size={24} />
               </div>
               <span className="text-xl font-black tracking-tighter text-gray-900 uppercase">
-                Aung Phyo<span className="text-blue-600">Khant</span>
+                Aung Phyo <span className="text-blue-600">Khant</span>
               </span>
             </Link>
 
