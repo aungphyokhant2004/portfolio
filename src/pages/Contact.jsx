@@ -18,11 +18,11 @@ export default function Contact() {
       handle: "aungphyokhant.official@gmail.com",
     },
     { name: "LinkedIn", icon: FaLinkedin, link: "https://linkedin.com/in/aungphyokhant", color: "text-blue-700", handle: "Aung Phyo Khant" },
-    { name: "Telegram", icon: SiTelegram, link: "https://t.me/alex122004", color: "text-sky-500", handle: "@alex122004" },
+    { name: "Telegram", icon: SiTelegram, link: "https://t.me/alex122004", color: "text-sky-500", handle: "Alex" },
     { name: "WhatsApp", icon: SiWhatsapp, link: "https://wa.me/959982835051", color: "text-green-600", handle: "+959 982 835 051" },
     { name: "Viber", icon: SiViber, link: "viber://add?number=959982835051", color: "text-purple-600", handle: "+959 982 835 051" },
-    { name: "Facebook", icon: SiFacebook, link: "https://facebook.com/aungphyokhant", color: "text-blue-600", handle: "Aung Phyo Khant" },
-    { name: "TikTok", icon: SiTiktok, link: "https://tiktok.com/@aungphyokhant", color: "text-slate-900", handle: "@122004apk" },
+    { name: "Facebook", icon: SiFacebook, link: "https://facebook.com/255982apk", color: "text-blue-600", handle: "Alex PK" },
+    { name: "TikTok", icon: SiTiktok, link: "https://tiktok.com/@122004apk", color: "text-slate-900", handle: "Alex" },
   ];
 
   const handleSubmit = (e) => {
