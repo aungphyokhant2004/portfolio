@@ -17,16 +17,18 @@ export default function Footer() {
               Aung Phyo Khant — A full-stack developer dedicated to building high-quality web and mobile solutions.
             </p>
             <div className="flex gap-4 pt-2">
-              <a href="#" className="hover:text-blue-500 transition-colors">
+              <a href="https://github.com/aungphyoekhant" className="hover:text-blue-500 transition-colors">
                 <LuGithub size={20} />
               </a>
-              <a href="#" className="hover:text-blue-500 transition-colors">
+              <a href="https://linkedin.com/in/aungphyokhant" className="hover:text-blue-500 transition-colors">
                 <LuLinkedin size={20} />
               </a>
-              <a href="#" className="hover:text-blue-500 transition-colors">
+              <a href="https://facebook.com/255982apk" className="hover:text-blue-500 transition-colors">
                 <LuFacebook size={20} />
               </a>
-              <a href="#" className="hover:text-blue-500 transition-colors">
+              <a
+                href="https://mail.google.com/mail/u/0/?fs=1&tf=cm&source=mailto&to=aungphyokhant.official@gmail.com"
+                className="hover:text-blue-500 transition-colors">
                 <LuMail size={20} />
               </a>
             </div>
@@ -65,7 +67,7 @@ export default function Footer() {
             <ul className="space-y-4 text-slate-400">
               <li>Yangon, Myanmar</li>
               <li>+959 982 835 051</li>
-              <li className="break-all text-blue-400">aungphyokhant@email.com</li>
+              <li className="break-all text-blue-400">aungphyokhant.official@gmail.com</li>
             </ul>
           </div>
         </div>

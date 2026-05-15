@@ -19,7 +19,7 @@ export default function Profile() {
   ];
 
   return (
-    <section className="pt-20 pb-20 bg-white">
+    <section className="pb-20 bg-white">
       <div className="container mx-auto px-6">
         <div className="max-w-6xl mx-auto">
           <div className="grid lg:grid-cols-12 gap-8">

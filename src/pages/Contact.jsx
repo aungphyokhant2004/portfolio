@@ -19,8 +19,8 @@ export default function Contact() {
     },
     { name: "LinkedIn", icon: FaLinkedin, link: "https://linkedin.com/in/aungphyokhant", color: "text-blue-700", handle: "Aung Phyo Khant" },
     { name: "Telegram", icon: SiTelegram, link: "https://t.me/alex122004", color: "text-sky-500", handle: "Alex" },
-    { name: "WhatsApp", icon: SiWhatsapp, link: "https://wa.me/959982835051", color: "text-green-600", handle: "+959 982 835 051" },
-    { name: "Viber", icon: SiViber, link: "viber://add?number=959982835051", color: "text-purple-600", handle: "+959 982 835 051" },
+    { name: "WhatsApp", icon: SiWhatsapp, link: "https://wa.me/959982835051", color: "text-green-600", handle: "Aung Phyo Khant" },
+    { name: "Viber", icon: SiViber, link: "viber://add?number=959982835051", color: "text-purple-600", handle: "Aung Phyo Khant" },
     { name: "Facebook", icon: SiFacebook, link: "https://facebook.com/255982apk", color: "text-blue-600", handle: "Alex PK" },
     { name: "TikTok", icon: SiTiktok, link: "https://tiktok.com/@122004apk", color: "text-slate-900", handle: "Alex" },
   ];

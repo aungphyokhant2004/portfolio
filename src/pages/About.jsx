@@ -47,7 +47,7 @@ export default function About() {
               <img
                 src={myPhoto}
                 alt="Aung Phyo Khant"
-                className="w-full aspect-[4/5] object-cover rounded-3xl shadow-xl grayscale hover:grayscale-0 transition-all duration-500"
+                className="w-full aspect-[4/5] object-cover rounded-2xl shadow-sm transition-all duration-500"
               />
               <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-blue-600/10 rounded-full blur-2xl -z-10"></div>
             </div>

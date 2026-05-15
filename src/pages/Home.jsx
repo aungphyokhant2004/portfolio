@@ -15,7 +15,7 @@ const Home = () => {
       tech: ["React", "Node.js", "Prisma", "SQLite", "Bootstrap"],
       image: systemImg,
       link: "#",
-      github: "https://github.com/aungphyokhant2004/harlan_food",
+      github: "https://github.com/aungphyoekhant/harlan_food",
     },
     {
       title: "Harlan Restaurant Management System",
@@ -23,7 +23,7 @@ const Home = () => {
       tech: ["React", "Tailwind CSS", "Express", "Prisma", "MySQL"],
       image: ecoImg, // ဒါကို Shopping list ပုံစံလေးနဲ့ အစားထိုးလိုက်ပါ
       link: "#",
-      github: "https://github.com/aungphyokhant2004/baby_shop_backend_and_database_mysql",
+      github: "https://github.com/aungphyoekhant/baby_shop_backend_and_database_mysql",
     },
   ];
 
@@ -55,9 +55,9 @@ const Home = () => {
             {projects.map((project, index) => (
               <div
                 key={index}
-                className="group bg-white rounded-[2rem] overflow-hidden border border-gray-100 shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-500">
+                className="group bg-white rounded-[2rem] overflow-hidden border border-gray-100 shadow-sm hover:shadow-2xl hover:-translate-y-1 transition-all duration-500">
                 {/* Image Container */}
-                <div className="relative overflow-hidden h-72 bg-gray-100">
+                <div className="relative overflow-hidden h-50 bg-gray-100">
                   <img
                     src={project.image}
                     alt={project.title}
@@ -67,28 +67,28 @@ const Home = () => {
                   <div className="absolute inset-0 bg-blue-900/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
                     <a
                       href={project.github}
-                      className="p-3 bg-white rounded-full text-slate-900 hover:bg-blue-600 hover:text-white transition-colors shadow-lg">
+                      className="p-2 bg-white rounded-full text-slate-900 hover:bg-blue-600 hover:text-white transition-colors shadow-lg">
                       <LuGithub size={24} />
                     </a>
                     <a
                       href={project.link}
-                      className="p-3 bg-white rounded-full text-slate-900 hover:bg-blue-600 hover:text-white transition-colors shadow-lg">
+                      className="p-2 bg-white rounded-full text-slate-900 hover:bg-blue-600 hover:text-white transition-colors shadow-lg">
                       <LuExternalLink size={24} />
                     </a>
                   </div>
                 </div>
 
                 {/* Content Area */}
-                <div className="p-8">
+                <div className="p-5">
                   <div className="flex flex-wrap gap-2 mb-4">
                     {project.tech.map((t) => (
-                      <span key={t} className="text-[10px] font-bold uppercase tracking-wider px-3 py-1 bg-blue-50 text-blue-600 rounded-full">
+                      <span key={t} className="text-[10px] font-bold uppercase tracking-wider px-1 bg-blue-50 text-blue-600 rounded-full">
                         {t}
                       </span>
                     ))}
                   </div>
                   <h3 className="text-2xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">{project.title}</h3>
-                  <p className="text-slate-600 mt-3 leading-relaxed">{project.desc}</p>
+                  <p className="text-gray-500 tex-sm mt-1 font-sans">{project.desc}</p>
                 </div>
               </div>
             ))}

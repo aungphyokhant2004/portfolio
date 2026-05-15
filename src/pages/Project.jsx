@@ -2,7 +2,7 @@ import { SiReact, SiNodedotjs, SiPrisma, SiTailwindcss, SiBootstrap, SiMysql, Si
 import { HiOutlineExternalLink, HiOutlineCode } from "react-icons/hi";
 
 export default function Project() {
-  const githubBase = "https://github.com/aungphyokhant2004";
+  const githubBase = "https://github.com/aungphyoekhant";
   // https://github.com/aungphyokhant2004/baby_shop_backend_and_database_mysql
 
   const projects = [

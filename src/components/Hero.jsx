@@ -65,7 +65,7 @@ const Hero = () => {
   return (
     <section className="min-h-screen pt-15 bg-white">
       {/* --- Intro Section --- */}
-      <div className="container mx-auto px-6 py-12 flex flex-col md:flex-row items-center justify-between">
+      <div className="container mx-auto px-6 mb-20 flex flex-col md:flex-row items-center justify-between gap-15">
         <div className="md:w-1/2 space-y-6 text-center md:text-left">
           <h2 className="text-blue-600 font-bold tracking-widest uppercase">Available for Hire</h2>
           <h1 className="text-5xl md:text-7xl font-black leading-tight bg-gradient-to-r from-blue-600 via-purple-500 to-blue-600 bg-clip-text text-transparent animate-gradient-x">
@@ -80,7 +80,7 @@ const Hero = () => {
             </button>
             <div className="flex gap-2">
               <a
-                href="https://github.com/aungphyokhant2004"
+                href="https://github.com/aungphyoekhant"
                 className="p-3 border rounded-xl hover:bg-gray-50 text-slate-600 hover:text-blue-600 transition-colors">
                 <LuGithub size={24} />
               </a>
@@ -93,12 +93,12 @@ const Hero = () => {
           </div>
         </div>
 
-        <div className="md:w-1/2 mt-12 md:mt-0 flex justify-center">
+        <div className=" md:mt-0 flex justify-center">
           <div className="relative">
             <div className="absolute -inset-4 bg-blue-100 rounded-full blur-2xl opacity-70"></div>
             <img
               src={myPhoto}
-              className="w-50 h-50 md:w-80 md:h-80 object-cover rounded-4xl shadow-2xl relative z-10 border-4 border-white"
+              className="w-50 h-50 md:w-80 md:h-80 object-cover rounded-4xl shadow-sm relative z-10 border border-white"
               alt="Aung Phyo Khant"
             />
           </div>
